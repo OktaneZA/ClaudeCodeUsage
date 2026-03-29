@@ -51,7 +51,7 @@ Open PowerShell and run:
 
 ```powershell
 git clone https://github.com/OktaneZA/ClaudeCodeUsage.git
-cd UsageMonitor
+cd ClaudeCodeUsage
 .\setup.ps1
 ```
 
@@ -67,7 +67,7 @@ The script installs Git and .NET 10 SDK if needed, builds the app, creates a des
 
 ```bash
 git clone https://github.com/OktaneZA/ClaudeCodeUsage.git
-cd UsageMonitor
+cd ClaudeCodeUsage
 dotnet run
 ```
 

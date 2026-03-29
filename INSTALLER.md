@@ -13,7 +13,7 @@ Or clone first, then run:
 
 ```powershell
 git clone https://github.com/OktaneZA/ClaudeCodeUsage.git
-cd UsageMonitor
+cd ClaudeCodeUsage
 .\setup.ps1
 ```
 
@@ -98,7 +98,7 @@ If you prefer to do it yourself:
 
 # 2. Clone
 git clone https://github.com/OktaneZA/ClaudeCodeUsage.git
-cd UsageMonitor
+cd ClaudeCodeUsage
 
 # 3. Publish
 dotnet publish ClaudeUsage.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o out\
