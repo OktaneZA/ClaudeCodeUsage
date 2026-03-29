@@ -1,0 +1,45 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+
+## NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+## Publish output
+publish/
+installer/publish/
+installer/output/
+
+## App runtime files
+config.json
+claudeusage.log
+*.log
+
+## OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+## Claude Code local settings
+.claude/

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>UsageMonitor</RootNamespace>
+    <AssemblyName>UsageMonitor</AssemblyName>
+    <AssemblyTitle>UsageMonitor</AssemblyTitle>
+    <AssemblyDescription>AI Usage Overlay</AssemblyDescription>
+    <StartupObject>UsageMonitor.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="UsageMonitor.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Exclude test subfolder from main project compilation -->
+    <Compile Remove="UsageMonitor.Tests\**" />
+    <None Remove="UsageMonitor.Tests\**" />
+  </ItemGroup>
+
+</Project>
